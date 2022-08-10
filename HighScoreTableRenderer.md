@@ -4,6 +4,8 @@ You can place this object in a room and in the `Room Start` event (or the `Creat
 As rendering an entire table with an unknown number of rows and multiple formatted columns is _expensive_ in CPU terms, the renderer objects do not draw the table to the screen directly.<br/>
 Instead, they draw the table to a private `Surface` only once (in the `set_table` function) and later on, in the `Draw` event they just draw that pre-rendered surface to the screen, saving tons of CPU time.
 
+**To force an update of the surface, you can invoke the `update()` function of the `HighScoreTableRenderer`. This will re-create the surface with the latest data!**
+
 ## Variable Definitions
 The `HighScoreTableRenderer` holds a large amount of _Variable Definitions_ to make it as flexible as it possibly can be. The advantage of this is, that you won't be forced to subclass a renderer just because something visual shall change. Chances are good, that you can achieve the desired result just by setting some of the variables.
 
