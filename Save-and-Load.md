@@ -6,7 +6,7 @@ To persist your HighScoreTable through `raptor`, you have three options:
 
 ## Option 1: GLOBALDATA
 This option is best for arcade games or other small games (like game-jam submissions) that can not save their progress to be continued later.<br/>
-This option is _not_ recommended for games, that can save their progress to a file, where the player may continue at a later point in time. Please consider Option 2 or 3 for such games.
+This option is _not recommended_ for games, that can save their progress to a file, where the player may continue at a later point in time. Please consider Option 2 or 3 for such games.
 
 `raptor` creates a global struct, which is accessible through the `GLOBALDATA` macro. Whatever you put in this struct, will be part of the savegame.
 
