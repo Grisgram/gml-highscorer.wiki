@@ -18,7 +18,7 @@ enum scoring {
 
 |Scoring|Use, when...|
 |---|---|
-|`score_high`|...you create a normal arcade-style highscore game. Highest score is on top|
+|`score_high`|...you create a normal arcade-style highscore game. Highest score is on top.|
 |`score_low`|...you create a game, where points are bad (like in the `"Hearts"` card game). Lowest score is on top.|
 |||
 |`time_high`|...you create kind of a survival game. Highest time is on top.|
