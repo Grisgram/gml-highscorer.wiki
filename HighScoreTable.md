@@ -18,11 +18,11 @@ enum scoring {
 
 |Scoring|Use, when...|
 |---|---|
-|score_high|...you create a normal arcade-style highscore game. Highest score is on top|
-|score_low|...you create a game, where points are bad (like in the `"Hearts"` card game. Lowest score is on top.|
+|`score_high`|...you create a normal arcade-style highscore game. Highest score is on top|
+|`score_low`|...you create a game, where points are bad (like in the `"Hearts"` card game). Lowest score is on top.|
 |||
-|time_high|...you create kind of a survival game. Highest time is on top.|
-|time_low|...you create some kind of racing game. Fastest time is on top.|
+|`time_high`|...you create kind of a survival game. Highest time is on top.|
+|`time_low`|...you create some kind of racing game. Fastest time is on top.|
 
 ## Functions
 There are several functions provided that shall make maintaining a highscore table easy:
@@ -37,6 +37,10 @@ The number of entries in the table.
 ### get_highscore_rank(_value)
 This function checks, if the specified value has earned a rank in the highscore table. Based on the `scoring` you provided, this function knows, whether to interpret the `_value` as a time or a score value and how to order it.<br/>
 If the `_value` fits in the table, the rank is returned. If the `_value` is not good enough for a highscore, `-1` is returned.
+
+**TIPP:** Use this function to check, if the player reached a high score, before you add it to the table. This way you can present a message like<br/>
+`Congratulations! You reached Rank #3 in the all-time-highscores!` or something similar.
+
 ```JS
 /// @function		get_highscore_rank(_value)
 /// @description	Returns the place in the highscore table for a specific
