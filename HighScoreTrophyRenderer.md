@@ -6,7 +6,7 @@ You can place this object in a room and in the `Room Start` event (or the `Creat
 As rendering an entire table with an unknown number of rows and multiple formatted columns is _expensive_ in CPU terms, the renderer objects do not draw the table to the screen directly.<br/>
 Instead, they draw the table to a private `Surface` only once (in the `set_table` function) and later on, in the `Draw` event they just draw that pre-rendered surface to the screen, saving tons of CPU time.
 
-**To force an update of the surface, you can invoke the `update()` function of the [[HighScoreTrophyRenderer]]. This will re-create the surface with the latest data!**
+**To force an update of the surface, you can invoke the `update()` function of the `HighScoreTrophyRenderer`. This will re-create the surface with the latest data!**
 
 ## Variable Definitions
 The `HighScoreTrophyRenderer` extends the _Variable Definitions_ of the [[HighScoreTableRenderer]] by some values needed for the trophy sprites.
@@ -19,4 +19,4 @@ Optionally, you can apply the `rank_*_color` values as draw_color for the sprite
 
 To activate this feature, set the `apply_rank_color_to_sprites` to `true`.
 
-All other variables behave identically to the [[HighScoreTrophyRenderer]].
+All other variables behave identically to the [[HighScoreTableRenderer]].
