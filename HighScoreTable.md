@@ -38,7 +38,8 @@ The number of entries in the table.
 This function checks, if the specified value has earned a rank in the highscore table. Based on the `scoring` you provided, this function knows, whether to interpret the `_value` as a time or a score value and how to order it.<br/>
 If the `_value` fits in the table, the rank is returned. If the `_value` is not good enough for a highscore, `-1` is returned.
 
-**TIPP:** Use this function to check, if the player reached a high score, before you add it to the table. This way you can present a message like<br/>
+**TIPP:** Use this function to check, if the player reached a high score, before you add it to the table.<br/>
+This way you can present a message like<br/>
 `Congratulations! You reached Rank #3 in the all-time-highscores!` or something similar.
 
 ```JS
@@ -52,8 +53,21 @@ If the `_value` fits in the table, the rank is returned. If the `_value` is not 
 /// @returns {int}	The place in the highscore table or -1, if no highscore.
 ```
 
+### register_highscore(_name, _score, _time, _id = undefined)
 ```JS
+/// @function		register_highscore(_name, _score, _time, _id = undefined)
+/// @description	Add a new entry to the highscore table.
+///			The added entry is returned or undefined, if the 
+///			score or time was not good enough for the table.
+/// @param {string} _name	The name of the player
+/// @param {int} _score		The points reached.
+/// @param {int} _time		The running time of the game. Expected to be in milliseconds.
+/// @param {any} _id		Optional value if you have some unique player ids in your game.
+/// @returns {HighScoreEntry} The entry generated or undefined, if this was not a highscore.
 ```
+
+## List functions
+If you want to render the table for yourself, because you use [Scribble](https://github.com/JujuAdams/Scribble) or any other rendering library, this group of functions lets you retrieve the table on a _per-column_ basis; this means, you can retrieve the list of names (one per line), or the list of scores (one per line), ordered as they would be displayed on screen.
 
 ```JS
 ```
