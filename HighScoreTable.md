@@ -34,7 +34,6 @@ There are several functions provided that shall make maintaining a highscore tab
 ```
 
 ## size()
-The number of entries in the table.
 ```JS
 /// @function		size()
 /// @description	Gets the number of entries in the table (not the array size)
