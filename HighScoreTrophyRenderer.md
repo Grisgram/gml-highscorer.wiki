@@ -19,4 +19,10 @@ Optionally, you can apply the `rank_*_color` values as draw_color for the sprite
 
 To activate this feature, set the `apply_rank_color_to_sprites` to `true`.
 
+---
+
+**IMPORTANT!** As the renderer pre-renders the table to a surface, the trophy sprites _will not be animated_. Only their first subimage is rendered to the surface!
+
+---
+
 All other variables behave identically to the [[HighScoreTableRenderer]].
