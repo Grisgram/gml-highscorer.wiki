@@ -1,0 +1,74 @@
+You create a highscore table for your game through the constructor of this class
+
+```JS
+var hstable = new HighScoreTable(10, scoring.score_high);
+```
+
+The first parameter is the maximum number of entries to store in the table. The class takes care to rotate the last entry out, if a new one is added.
+
+The second parameter defines the sort order of the table. This is done through the `scoring` enum:
+```JS
+enum scoring {
+	score_high	= 1,
+	score_low	= 2,
+	time_high	= 3,
+	time_low	= 4,
+}
+```
+
+|Scoring|Use, when...|
+|---|---|
+|score_high|...you create a normal arcade-style highscore game. Highest score is on top|
+|score_low|...you create a game, where points are bad (like in the `"Hearts"` card game. Lowest score is on top.|
+|||
+|time_high|...you create kind of a survival game. Highest time is on top.|
+|time_low|...you create some kind of racing game. Fastest time is on top.|
+
+## Functions
+There are several functions provided that shall make maintaining a highscore table easy:
+
+### size()
+The number of entries in the table.
+```JS
+/// @function		size()
+/// @description	Gets the number of entries in the table (not the array size)
+```
+
+### get_highscore_rank(_value)
+This function checks, if the specified value has earned a rank in the highscore table. Based on the `scoring` you provided, this function knows, whether to interpret the `_value` as a time or a score value and how to order it.<br/>
+If the `_value` fits in the table, the rank is returned. If the `_value` is not good enough for a highscore, `-1` is returned.
+```JS
+/// @function		get_highscore_rank(_value)
+/// @description	Returns the place in the highscore table for a specific
+///			score value. Which field is compared depends on the "scoring"
+///			of the table (score high/low, time high/low).
+///			If the supplied value is not good enough for a place in the
+///			highscore table, -1 is returned.
+/// @param {real}	_value	The value to compare in the table
+/// @returns {int}	The place in the highscore table or -1, if no highscore.
+```
+
+```JS
+```
+
+```JS
+```
+
+```JS
+```
+
+```JS
+```
+
+```JS
+```
+
+```JS
+```
+
+```JS
+```
+
+```JS
+```
+
