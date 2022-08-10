@@ -1,4 +1,4 @@
-This is a more sophisticated renderer for a [[HighScoreTable]], as it allows trophy sprites to be rendered and the top 3 are promoted way more than in the standard `HighScoreTableRenderer`.
+This is a more sophisticated renderer for a [[HighScoreTable]], as it allows trophy sprites to be rendered and the top 3 are promoted way more than in the standard [[HighScoreTableRenderer]].
 
 You can place this object in a room and in the `Room Start` event (or the `Create` event of any controller object), you just need to invoke `set_table(_table)` on the `HighScoreTrophyRenderer` to make it render the highscores to the screen.
 
