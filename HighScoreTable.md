@@ -46,7 +46,7 @@ If the `_value` fits in the table, the rank is returned. If the `_value` is not 
 
 **TIPP:** Use this function to check, if the player reached a high score, before you add it to the table.<br/>
 This way you can present a message like<br/>
-`Congratulations! You reached Rank #3 in the all-time-highscores!` or something similar.
+`Congratulations! You reached Rank #3 in the all-time-highscores! Enter your name in the box below:` or something similar.
 
 ```JS
 /// @function		get_highscore_rank(_value)
