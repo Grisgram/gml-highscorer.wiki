@@ -29,14 +29,14 @@ var hsTable = new HighScoreTable(10, scoring.score_high);
 hsTable.data = GLOBALDATA.highscores;
 ```
 
-## Option 2: Game Settings file
+## Option 2: Game Settings File
 As mentioned at the start of this page, it's a common practise, to create a savegame file that holds the games' settings.
 
 This is a perfect place to also add your highscore table to this file. No matter, if your settings are contained in a global struct, in the `data` member of the _MainRoomController_ or anywhere else. As long as your games ensures, that only one settings file exists, it's a perfect place, to add your HighScoreTable to the data of this settings struct.
 
 To do this, you use a similar code as shown above, in option 1. Just assign the `.data` of your `HighScoreTable` to any member in your settings struct.
 
-## Option 3: Dedicated HighScore file
+## Option 3: Dedicated HighScore File
 This is the universal option, that works always, but it requires a few extra lines of code.
 
 I recommend, using [SNAP](https://github.com/JujuAdams/SNAP) to serialize/deserialize your HighScoreTable, but you can use, whatever you like, of course.
