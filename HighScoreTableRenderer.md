@@ -10,7 +10,7 @@ Instead, they draw the table to a private `Surface` only once (in the `set_table
 The `HighScoreTableRenderer` holds a large amount of _Variable Definitions_ to make it as flexible as it possibly can be. The advantage of this is, that you won't be forced to subclass a renderer just because something visual shall change. Chances are good, that you can achieve the desired result just by setting some of the variables.
 
 These are settings of the `HighScoreTableRenderer` of the demo room in the repository:
-![image](https://user-images.githubusercontent.com/19487451/183913807-32ddad82-e1b3-4762-ba58-b9d8be945af0.png)
+![image](https://user-images.githubusercontent.com/19487451/187249306-8835e6a7-dc28-4254-b8f8-583981b0458a.png)
 
 Most of them are self-explanatory, just let me pick some specials to explain in detail:
 
@@ -19,3 +19,4 @@ Most of them are self-explanatory, just let me pick some specials to explain in 
 * `from_rank`, `to_rank` - Allows you to only render parts of the table. You can use this to support _paging_ for large tables.
 * `draw_on_gui` - If you disable this, the object will render in the `Draw` event instead of `DrawGUI`.
 * `draw_debug_frame` - in case you receive unexpected results when rendering, you can turn this on to have a transparent green underlay drawn, which has the exact size of the pre-rendered surface. This way you can easily find problems, like overlaps with other elements or maybe even a bug in the `HighScoreTableRenderer`. Please open an issue, if that's the case! 
+* `render_background_darken` - Specify a value from 0...1 for the amount of darkening of the background of the table.
