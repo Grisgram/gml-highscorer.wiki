@@ -35,7 +35,7 @@ As mentioned at the start of this page, it's a common practise, to create a save
 
 This is a perfect place to also add your highscore table to this file. No matter, if your settings are contained in a global struct, in the `data` member of the _MainRoomController_ or anywhere else. As long as your games ensures, that only one settings file exists, it's a perfect place, to add your HighScoreTable to the data of this settings struct.
 
-To do this, you use a similar code as shown above, in option 1. Just assign the `.data` of your `HighScoreTable` to any member in your settings struct.
+To do this, you use a similar code as shown above, in option 1. Just invoke the `.assign_data` method with on your `HighScoreTable` with any member in your settings struct.
 
 ## Option 3: Dedicated HighScore File
 This is the universal option, that works always, but it requires a few extra lines of code.
@@ -44,4 +44,4 @@ I recommend, using [SNAP](https://github.com/JujuAdams/SNAP) to serialize/deseri
 
 I can not provide much code here, as there are many different ways to put a struct to a file, just remember, that the same principles apply as in the other options:
 * write  the `.data` of your HighscoreTable to a file 
-* and when you read the file back, just assign it to the `.data` again, like shown in the example above.
+* and when you read the file back, invoke the `.assign_data` method on the `HighscoreTable` class, like shown in the example above.
