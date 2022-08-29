@@ -26,7 +26,7 @@ The HighScoreTable holds a `data` member, which contains the entries and everyth
 ```JS
 // After your game has been loaded
 var hsTable = new HighScoreTable(10, scoring.score_high);
-hsTable.data = GLOBALDATA.highscores;
+hsTable.assign_data(GLOBALDATA.highscores);
 ```
 
 ## Option 2: Game Settings File
