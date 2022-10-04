@@ -1,18 +1,18 @@
 You create a highscore table for your game through the constructor of this class
 
 ```JS
-var hstable = new HighScoreTable(10, scoring.score_high);
+var hstable = new HighScoreTable('Highscores', 10, scoring.score_high);
 ```
 
-The first parameter is the maximum number of entries to store in the table. The class takes care to rotate the last entry out, if a new one is added.
+Give the table a name and a maximum number of entries to store in it. The class takes care to rotate the last entry out, if a new one is added.
 
 The second parameter defines the sort order of the table. This is done through the `scoring` enum:
 ```JS
 enum scoring {
-	score_high	= 1,
-	score_low	= 2,
-	time_high	= 3,
-	time_low	= 4,
+	score_high	= 0,
+	score_low	= 1,
+	time_high	= 2,
+	time_low	= 3,
 }
 ```
 
