@@ -10,7 +10,7 @@ Instead, they draw the table to a private `Surface` only once (in the `set_table
 The `HighScoreTableRenderer` holds a large amount of _Variable Definitions_ to make it as flexible as it possibly can be. The advantage of this is, that you won't be forced to subclass a renderer just because something visual shall change. Chances are good, that you can achieve the desired result just by setting some of the variables.
 
 These are settings of the `HighScoreTableRenderer` of the demo room in the repository:
-![image](https://user-images.githubusercontent.com/19487451/187249306-8835e6a7-dc28-4254-b8f8-583981b0458a.png)
+![image](https://user-images.githubusercontent.com/19487451/194895983-7eb0b5c8-f7fe-4ae5-8ad4-b6fa4e5077e6.png)
 
 Most of them are self-explanatory, just let me pick some specials to explain in detail:
 
