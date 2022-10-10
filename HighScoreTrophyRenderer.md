@@ -12,7 +12,7 @@ Instead, they draw the table to a private `Surface` only once (in the `set_table
 The `HighScoreTrophyRenderer` extends the _Variable Definitions_ of the [[HighScoreTableRenderer]] by some values needed for the trophy sprites.
 
 These are settings of the `HighScoreTrophyRenderer` of the demo room in the repository:
-![image](https://user-images.githubusercontent.com/19487451/187249125-8f6130d2-c211-4e67-802a-4d8cbed69457.png)
+![image](https://user-images.githubusercontent.com/19487451/194895759-194d1a9a-b86a-4b22-8774-f68aa0647519.png)
 
 New are the three `_trophy_sprite` variables that let you set the iconic sprites to be used as trophies.
 Optionally, you can apply the `rank_*_color` values as draw_color for the sprites, for instance, if you use the same sprite for all ranks and you just want to have them colored differently.
